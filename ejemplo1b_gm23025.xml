@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<!-- ejemplo1.xml  GM23025 -->
+<?xml-stylesheet type="text/css" href="gm23025-ejemplo1b.css"?>
+<fichero>
+    <ficha id="1" fechaingreso="1/11/2012">
+        <nombre>Antonio</nombre>
+       <apellido>Barbero</apellido>
+       <direccion>Calle de Los Andes, 45</direccion>
+    </ficha>
+    <ficha id="2" fechaingreso="1/12/2025">
+        <nombre>Gissi</nombre>
+       <apellido>Giron</apellido>
+       <direccion>El cielo 115</direccion>
+    </ficha>
+    <ficha id="3" fechaingreso="07/12/2025" dui="06866857-3" isss="123124145" afp="21314413212">
+        <nombre>Karla</nombre>
+       <apellido>Martinez</apellido>
+       <direccion>El cielo 115</direccion>
+    </ficha>
+</fichero>

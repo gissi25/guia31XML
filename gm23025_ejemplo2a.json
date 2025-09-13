@@ -1,0 +1,33 @@
+{
+    "@attributes": {
+        "nombre": "El Salvador",
+        "moneda": "EURO",
+        "codigoTelefonico": "503"
+    },
+    "departamento": [
+        {
+            "@attributes": {
+                "id": "1",
+                "nombre": "San Salvador"
+            },
+            "cabecera": "San Salvador",
+            "habitantes": "1,700,000",
+            "altura": "545 MSNM"
+        },
+        {
+            "@attributes": {
+                "id": "2",
+                "nombre": "San Salvador"
+            },
+            "idioma": {
+                "oficial": "español",
+                "autoctono": "nahuatl",
+                "segundo": "ingles"
+            },
+            "cabecera": "San Salvador",
+            "habitantes": "1,700,000",
+            "altura": "545 MSNM",
+            "areaTerritorial": "6158971054"
+        }
+    ]
+}

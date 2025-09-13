@@ -1,0 +1,246 @@
+pais {
+            display: block;
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 50px;
+            background: #1c1c1c;
+            border: 2px solid #4a4a4a;
+            box-shadow: 
+                0 0 30px rgba(0, 0, 0, 0.8),
+                inset 0 0 20px rgba(255, 255, 255, 0.02);
+        }
+
+        pais::before {
+            content: attr(nombre);
+            display: block;
+            font-family: 'Cinzel', serif;
+            font-size: 36px;
+            font-weight: 700;
+            color: #d4af37;
+            text-align: center;
+            margin-bottom: 30px;
+            padding-bottom: 20px;
+            border-bottom: 3px double #666;
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.7);
+            letter-spacing: 3px;
+        }
+
+        pais::after {
+            content: "💰 " attr(moneda) " | 📞 +" attr(codigoTelefonico);
+            display: block;
+            text-align: center;
+            font-size: 16px;
+            color: #999;
+            margin-bottom: 30px;
+            font-weight: 400;
+            letter-spacing: 1px;
+        }
+
+        departamento {
+            display: block;
+            background: #262626;
+            border: 1px solid #555;
+            margin: 30px 0;
+            padding: 35px;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.5);
+        }
+
+        departamento::before {
+            content: "DEPARTAMENTO " attr(id) " - " attr(nombre);
+            display: block;
+            font-family: 'Cinzel', serif;
+            font-size: 20px;
+            font-weight: 600;
+            color: #c0c0c0;
+            background: #1a1a1a;
+            padding: 15px 0;
+            margin: -35px -35px 30px -35px;
+            text-align: center;
+            border-bottom: 2px solid #444;
+            letter-spacing: 2px;
+        }
+
+        cabecera {
+            display: block;
+            font-size: 22px;
+            font-weight: 600;
+            color: #d4af37;
+            margin: 20px 0;
+            padding: 15px 0;
+            border-bottom: 1px solid #444;
+        }
+
+        cabecera::before {
+            content: "CABECERA: ";
+            font-weight: 400;
+            color: #888;
+            font-size: 16px;
+            letter-spacing: 1px;
+        }
+
+        habitantes {
+            display: block;
+            font-size: 18px;
+            color: #b3b3b3;
+            margin: 15px 0;
+            padding: 10px 0;
+            font-weight: 400;
+        }
+
+        habitantes::before {
+            content: "HABITANTES: ";
+            font-weight: 600;
+            color: #777;
+            font-size: 14px;
+            letter-spacing: 1px;
+        }
+
+        altura {
+            display: block;
+            font-size: 18px;
+            color: #b3b3b3;
+            margin: 15px 0;
+            padding: 10px 0;
+            font-weight: 400;
+        }
+
+        altura::before {
+            content: "ALTITUD: ";
+            font-weight: 600;
+            color: #777;
+            font-size: 14px;
+            letter-spacing: 1px;
+        }
+
+        areaTerritorial {
+            display: block;
+            font-size: 18px;
+            color: #b3b3b3;
+            margin: 15px 0;
+            padding: 10px 0;
+            font-weight: 400;
+        }
+
+        areaTerritorial::before {
+            content: "ÁREA TERRITORIAL: ";
+            font-weight: 600;
+            color: #777;
+            font-size: 14px;
+            letter-spacing: 1px;
+        }
+
+        areaTerritorial::after {
+            content: " km²";
+            color: #888;
+            font-size: 14px;
+        }
+
+        idioma {
+            display: block;
+            background: #1f1f1f;
+            border: 1px solid #3a3a3a;
+            padding: 20px;
+            margin: 20px 0;
+            border-left: 4px solid #d4af37;
+        }
+
+        idioma::before {
+            content: "IDIOMAS";
+            display: block;
+            font-family: 'Cinzel', serif;
+            font-size: 16px;
+            font-weight: 600;
+            color: #d4af37;
+            margin-bottom: 15px;
+            letter-spacing: 2px;
+        }
+
+        oficial {
+            display: block;
+            font-size: 16px;
+            color: #e6e6e6;
+            margin: 8px 0;
+            font-weight: 600;
+        }
+
+        oficial::before {
+            content: "• Oficial: ";
+            color: #999;
+            font-weight: 400;
+        }
+
+        autoctono {
+            display: block;
+            font-size: 16px;
+            color: #e6e6e6;
+            margin: 8px 0;
+            font-weight: 600;
+        }
+
+        autoctono::before {
+            content: "• Autóctono: ";
+            color: #999;
+            font-weight: 400;
+        }
+
+        segundo {
+            display: block;
+            font-size: 16px;
+            color: #e6e6e6;
+            margin: 8px 0;
+            font-weight: 600;
+        }
+
+        segundo::before {
+            content: "• Segundo: ";
+            color: #999;
+            font-weight: 400;
+        }
+
+        /* Efectos hover simples */
+        departamento:hover {
+            background: #2a2a2a;
+            border-color: #666;
+        }
+
+        cabecera:hover {
+            color: #f4d03f;
+        }
+
+        /* Separadores góticos */
+        departamento + departamento::before {
+            border-top: 1px solid #333;
+            margin-top: -35px;
+            padding-top: 20px;
+        }
+
+        /* Responsive */
+        @media (max-width: 600px) {
+            pais {
+                padding: 30px 25px;
+                margin: 20px;
+            }
+            
+            pais::before {
+                font-size: 28px;
+                letter-spacing: 2px;
+            }
+            
+            departamento {
+                padding: 25px 20px;
+            }
+            
+            departamento::before {
+                font-size: 16px;
+                padding: 12px 0;
+                letter-spacing: 1px;
+            }
+            
+            cabecera {
+                font-size: 20px;
+            }
+            
+            habitantes, altura, areaTerritorial {
+                font-size: 16px;
+            }
+        }

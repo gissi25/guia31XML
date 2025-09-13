@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<!-- ejemplo2.xml  GM23025 -->
+<?xml-stylesheet type="text/css" href="gm23025-ejemplo2b.css"?>
+<pais nombre="El Salvador" moneda="EURO" codigoTelefonico="503">
+  <idioma>
+      <oficial>español</oficial>
+      <autoctono>nahuatl</autoctono>
+      <segundo>ingles</segundo>
+  </idioma>
+  <departamento id="1" nombre="San Salvador">
+      <cabecera>San Salvador</cabecera>
+      <habitantes>1,700,000</habitantes>
+      <altura>515 MSNM</altura>
+  </departamento>
+  <departamento id="2" nombre="San Vicente">
+    <cabecera>San Vicente</cabecera>
+    <habitantes>1,700,050</habitantes>
+    <altura>546 MSNM</altura>
+    <areaTerritorial>6158971054</areaTerritorial>
+  </departamento>
+   <departamento id="3" nombre="Chalatenango">
+    <cabecera>chalatenango</cabecera>
+    <habitantes>1,700,880</habitantes>
+    <altura>549 MSNM</altura>
+    <areaTerritorial>61249303</areaTerritorial>
+  </departamento>
+</pais>

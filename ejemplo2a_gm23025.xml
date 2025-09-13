@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<!-- ejemplo2.xml  GM23025 -->
+<?xml-stylesheet type="text/css" href="gm23025-ejemplo2a.css"?>
+<pais nombre="El Salvador" moneda="EURO" codigoTelefonico="503">
+  <departamento id="1" nombre="San Salvador">
+      <cabecera>San Salvador</cabecera>
+      <habitantes>1,700,000</habitantes>
+      <altura>545 MSNM</altura>
+  </departamento>
+  <departamento id="2" nombre="San Salvador">
+    <idioma>
+      <oficial>español</oficial>
+      <autoctono>nahuatl</autoctono>
+      <segundo>ingles</segundo>
+    </idioma>
+    <cabecera>San Salvador</cabecera>
+    <habitantes>1,700,000</habitantes>
+    <altura>545 MSNM</altura>
+    <areaTerritorial>6158971054</areaTerritorial>
+  </departamento>
+</pais>

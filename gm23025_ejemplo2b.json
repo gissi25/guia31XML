@@ -1,0 +1,43 @@
+{
+    "@attributes": {
+        "nombre": "El Salvador",
+        "moneda": "EURO",
+        "codigoTelefonico": "503"
+    },
+    "idioma": {
+        "oficial": "español",
+        "autoctono": "nahuatl",
+        "segundo": "ingles"
+    },
+    "departamento": [
+        {
+            "@attributes": {
+                "id": "1",
+                "nombre": "San Salvador"
+            },
+            "cabecera": "San Salvador",
+            "habitantes": "1,700,000",
+            "altura": "515 MSNM"
+        },
+        {
+            "@attributes": {
+                "id": "2",
+                "nombre": "San Vicente"
+            },
+            "cabecera": "San Vicente",
+            "habitantes": "1,700,050",
+            "altura": "546 MSNM",
+            "areaTerritorial": "6158971054"
+        },
+        {
+            "@attributes": {
+                "id": "3",
+                "nombre": "Chalatenango"
+            },
+            "cabecera": "chalatenango",
+            "habitantes": "1,700,880",
+            "altura": "549 MSNM",
+            "areaTerritorial": "61249303"
+        }
+    ]
+}
